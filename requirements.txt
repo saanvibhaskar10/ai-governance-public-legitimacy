@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+nltk
+textblob
+gensim
+bertopic
+sentence-transformers
+transformers
+torch
+accelerate
+openpyxl
+tqdm
